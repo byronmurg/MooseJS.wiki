@@ -41,14 +41,14 @@ class Appointment extends MooseJS.defineClass({
         end:   { is:"rw", isa:Date,   required:true, trigger:checkTimes},
     }
 })
-{};
+{}
 
 
 const dentistAppointment = new Appointment({
     name:  "Dentist",
     start: new Date('2018-09-09 12:00:00'),
     end:   new Date('2018-09-09 13:00:00')
-});
+})
 
 try {
     dentistAppointment.start = '2018-09-09 14:00:00'
@@ -66,7 +66,7 @@ We could also revert the value without throwing an exception.
 
 function checkTimes(obj, newValue, oldValue, prop){
     if (obj.start >= obj.end)
-        obj[prop] = oldValue; // Just revert and pretend that nothing happened.
+        obj[prop] = oldValue // Just revert and pretend that nothing happened.
 }
 
 ```
