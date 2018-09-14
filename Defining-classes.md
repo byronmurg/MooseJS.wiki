@@ -1,5 +1,3 @@
-# Defining classes
-
 Lets start by defining a class. MooseJS classes work in exactly the same way as classes defined in the 'native' JavaScript way.
 
 ```js
