@@ -8,3 +8,4 @@ I'm working on this as you read it so please bear with me!
 * [Defining classes](Defining-classes)
 * [Triggers](Triggers)
 * [Finality](Finality)
+* [Naming](Naming)
